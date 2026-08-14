@@ -13,4 +13,12 @@ fun main() {
         // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
         println("i = $i")
     }
+
+}
+fun multpleArgs(vararg args:Int):Int{
+    var total=0
+    for(num in args) {
+        total+=num
+    }
+    return total
 }
